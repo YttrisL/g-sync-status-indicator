@@ -34,7 +34,7 @@ wherever it is.
 - **App exceptions**: list the apps it shouldn't stay on top of. When one of them is in front of the widget, the
   widget steps aside.
 - **Your words, your colors**: rename every state and pick its color in a small text file. Changes show up
-  instantly. Three text sizes.
+  instantly. Three text sizes, aligned left, center or right.
 - **Blends into your taskbar** (optional): the *Default* theme is bold outlined text, readable over anything.
   The *Windows 10* and *Windows 11* themes use the taskbar clock's own font, size and smoothing, without outline.
 - **Featherweight**: one ~220 KB native exe, no runtime to install, no admin rights. It never steals focus and has
@@ -63,8 +63,8 @@ Don't want it at startup? Untick **Start with Windows** in its right-click menu.
 ## Use
 
 - **Drag** the text to move it (while *Lock position* is off).
-- **Right-click** for the menu: choose the monitors, lock position, theme, text size, edit settings, start with
-  Windows, diagnostics, exit.
+- **Right-click** for the menu: choose the monitors, lock position, theme, text size, text align, edit
+  settings, start with Windows, diagnostics, exit.
 
 ### When it shows ON
 
@@ -90,6 +90,7 @@ opens it, and changes apply as soon as you save. Labels are under `[Labels]`, co
 | `HideOver` | Programs the widget hides behind when their window covers it (default `vmconnect.exe`) |
 | `Theme` | `Default`, `Windows10` or `Windows11` (also in the right-click menu) |
 | `Size` | `0` small, `1` medium, `2` large |
+| `TextAlign` | Where the text sits in the widget, which is as wide as its longest label: `Left`, `Center` (default) or `Right` (also in the right-click menu) |
 
 Each entry of `Monitors` can be a monitor id (right-click → *Diagnostics* lists them), a hardware id (every monitor
 of that model), a monitor name, or the number Windows shows in *Settings → System → Display*.
